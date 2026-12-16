@@ -2,9 +2,11 @@ import { Component,lazy,Suspense,useEffect,useState } from 'react';
 import type { ErrorInfo,ReactNode } from 'react';
 import { BrowserRouter,Routes,Route } from 'react-router-dom';
 import { StoreProvider,useStore } from './store';
-import { Session,Missing } from './pages/Session';
+
 import { PwaStatus } from './components/PwaControls';
 import { Brand } from './components/Brand';
+const Session = lazy(() => import('./pages/Session').then(m => ({ default: m.Session })));
+const Missing = lazy(() => import('./pages/Session').then(m => ({ default: m.Missing })));
 const Home=lazy(()=>import('./pages/Home').then(m=>({default:m.Home})));
 const Journeys=lazy(()=>import('./pages/Journeys').then(m=>({default:m.Journeys})));
 const JourneyPath=lazy(()=>import('./pages/JourneyPath').then(m=>({default:m.JourneyPath})));

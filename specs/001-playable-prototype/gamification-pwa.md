@@ -1,6 +1,6 @@
 # Evolução de gamificação, trilha e PWA - 25/09/2026
 
-Decisão mais recente: `/Users/lucasz/Downloads/codex_gamificacao_trilha_pwa.md`. As instruções do documento foram adaptadas ao produto implementado e à constituição do GravaTexto.
+Decisão de produto registrada em setembro de 2026.
 
 ## Identidade
 

@@ -8,7 +8,7 @@ const wait=async()=>{for(let n=0;n<50;n++){try{if((await fetch(origin)).ok)retur
 try{
  await wait();
  const manifest=await (await fetch(`${origin}/manifest.webmanifest`)).json();
- if(manifest.display!=='standalone'||manifest.icons.length<3)throw Error('Manifesto incompleto');
+ if(manifest.lang!=='pt-BR'||manifest.display!=='standalone'||manifest.icons.length<3)throw Error('Manifesto incompleto');
  for(const icon of manifest.icons)if(!(await fetch(origin+icon.src)).ok)throw Error(`Ícone ausente: ${icon.src}`);
  if(!(await fetch(`${origin}/sw.js`)).ok)throw Error('Service worker ausente');
  const browser=await chromium.launch(),context=await browser.newContext({serviceWorkers:'allow'}),page=await context.newPage();

@@ -6,3 +6,13 @@ dist/
 test-results/
 playwright-report/
 coverage/
+
+# Artefatos locais de desenvolvimento
+dev-dist/
+tmp/
+*.tsbuildinfo
+*.code-workspace
+gravatexto-hostinger-*.zip
+.agents/
+.impeccable/
+.specify/

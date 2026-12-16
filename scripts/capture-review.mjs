@@ -6,7 +6,7 @@ const browser=await chromium.launch(),page=await browser.newPage();
 await page.emulateMedia({reducedMotion:'reduce'});
 for(const [name,width] of [['desktop',1440],['mobile',390]]){
  await page.setViewportSize({width,height:900});await page.goto('http://127.0.0.1:5173');
- await page.getByRole('heading',{name:'Qual jornada vamos praticar?'}).waitFor();
+ await page.getByRole('heading',{name:'Que bom ter você aqui.'}).waitFor();
  await page.screenshot({path:`.impeccable/review/${name}.png`,fullPage:true});
 }
 await page.getByRole('button',{name:'Painel de teste',exact:true}).click();
