@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**[Abrir o GravaTexto](https://orchid-wolverine-830634.hostingersite.com/) · [Escolher uma jornada](https://orchid-wolverine-830634.hostingersite.com/explore) · [Executar localmente](#executar-localmente)**
+**[Abrir o GravaTexto](https://orchid-wolverine-830634.hostingersite.com/) · [Escolher uma jornada](https://orchid-wolverine-830634.hostingersite.com/explore)**
 
 [![Verificações do projeto](https://github.com/olucasz/GravaTexto/actions/workflows/validar.yml/badge.svg)](https://github.com/olucasz/GravaTexto/actions/workflows/validar.yml)
 
@@ -12,22 +12,18 @@
 
 Um aplicativo de prática bíblica para quem quer lembrar tanto das palavras de um versículo quanto de onde encontrá-lo. Desenvolvi o GravaTexto para sessões curtas no celular, com exercícios interativos, revisões espaçadas e progresso salvo no próprio aparelho.
 
-<table>
-<tr>
-<td width="26%" align="center"><a href="https://orchid-wolverine-830634.hostingersite.com/"><img src="docs/portfolio/qr.png" width="158" alt="QR Code para abrir a demonstração no celular"></a></td>
-<td>
+## Experimente em poucos minutos
 
-### Experimente em poucos minutos
-
-1. Abra a câmera do celular e leia o QR Code ou [entre pela demonstração](https://orchid-wolverine-830634.hostingersite.com/).
-2. Toque em **Conhecer próximo texto** e leia a passagem.
-3. Selecione **Vamos praticar**, responda e confira a correção.
+1. [Abra o aplicativo](https://orchid-wolverine-830634.hostingersite.com/) e toque em **Conhecer próximo texto**.
+2. Leia a passagem e selecione **Vamos praticar**.
+3. Escolha uma resposta e toque em **Verificar** para ver a correção.
 
 Não é preciso criar conta. Para usar offline, aguarde a confirmação no primeiro acesso com internet.
 
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://orchid-wolverine-830634.hostingersite.com/"><img src="docs/portfolio/qr.png" width="180" alt="QR Code para abrir a demonstração no celular"></a><br>
+<sub>Escaneie com a câmera do celular ou toque no QR Code.</sub>
+</p>
 
 ## Da primeira leitura à revisão
 
